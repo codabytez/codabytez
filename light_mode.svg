@@ -79,24 +79,24 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="450"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">linkedin.com/in/codabytez</tspan></tspan>
 <tspan x="390" y="470"></tspan>
 <tspan x="390" y="490">- GitHub Stats -———————————————————————————————————————-—-</tspan>
-<tspan x="390" y="510"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">23</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">83</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">1</tspan></tspan>
-<tspan x="390" y="530"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">2,067</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">16</tspan></tspan>
-<tspan x="390" y="550"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">1,000,066</tspan> ( <tspan class="addColor">1,416,550</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">416,484</tspan><tspan class="delColor">--</tspan> )</tspan>
+<tspan x="390" y="510"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">24</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">84</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">1</tspan></tspan>
+<tspan x="390" y="530"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">2,079</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">16</tspan></tspan>
+<tspan x="390" y="550"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">1,006,035</tspan> ( <tspan class="addColor">1,422,692</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">416,657</tspan><tspan class="delColor">--</tspan> )</tspan>
 <tspan x="390" y="570"><tspan class="cc">. </tspan><tspan class="key">Top Languages</tspan>:<tspan class="cc">  </tspan><tspan class="value">TypeScript 72% · Vue 19% · JavaScript 4%</tspan></tspan>
 </text>
 <text x="15" y="395.5" class="sparklabel" font-size="11px">
 <tspan x="15" y="395.5">Contribution activity</tspan>
 </text>
 <text x="15" y="435.5" class="spark" font-size="30px">
-<tspan x="15" y="435.5" textLength="345" lengthAdjust="spacingAndGlyphs">▄▅▄▄▄▄▃▄▅▅▄▆▅▄▃▄▄▃▄▃▄▅▄▅▅▅▄▄▆▃▅▅▄▄▅▄▆█▆▅▅▄▄▃▃▂▃▃▃▃▂▁</tspan>
+<tspan x="15" y="435.5" textLength="345" lengthAdjust="spacingAndGlyphs">▄▅▄▄▄▄▃▄▅▅▄▆▅▄▃▄▄▃▄▃▄▅▄▅▅▅▄▄▆▃▅▅▄▄▅▄▆█▆▅▅▄▄▃▃▂▃▃▃▃▂▃</tspan>
 </text>
 <text x="15" y="455.5" class="sparklabel" font-size="11px">
-<tspan x="15" y="455.5">3,118 contributions in the last year · peak 263/week</tspan>
+<tspan x="15" y="455.5">3,143 contributions in the last year · peak 263/week</tspan>
 </text>
 <text x="15" y="485.5" class="panel" font-size="12px">
 <tspan x="15" y="485.5">- Music (last 4 weeks) -——————————————————————-—-</tspan>
-<tspan x="15" y="504.5"><tspan class="cc">. </tspan><tspan class="key">On repeat</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Glitching - Demo,</tspan></tspan>
-<tspan x="15" y="523.5"><tspan class="cc">.</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Send My Love (To Your New Lover)</tspan></tspan>
+<tspan x="15" y="504.5"><tspan class="cc">. </tspan><tspan class="key">On repeat</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Commander,</tspan></tspan>
+<tspan x="15" y="523.5"><tspan class="cc">.</tspan><tspan class="cc"> ... </tspan><tspan class="value">Will You Be There (Theme from "Free Willy")</tspan></tspan>
 <tspan x="15" y="542.5"><tspan class="cc">. </tspan><tspan class="key">Top track</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">500 Miles - Peter, Paul and Mary</tspan></tspan>
 <tspan x="15" y="561.5"><tspan class="cc">. </tspan><tspan class="key">Top artists</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">SAINt JHN, Olivia Rodrigo</tspan></tspan>
 </text>
